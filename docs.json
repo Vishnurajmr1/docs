@@ -89,8 +89,8 @@
     }
   },
   "logo": {
-    "light": "/logo/favicon.ico",
-    "dark": "/logo/favicon.ico"
+    "light": "/logo/logo-smart-campus.png",
+    "dark": "/logo/logo-smart-campus-white.png"
   },
   "navbar": {
     "links": [
